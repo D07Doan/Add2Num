@@ -9,6 +9,14 @@ public class MyBigNumber {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(MyBigNumber.class);
 
+    /**
+     * Returns stn1 + stn2.
+     *
+     * @param stn1 first number, digits only
+     * @param stn2 second number, digits only
+     * @return the sum as a string
+     */
+
     public String sum(String stn1, String stn2) {
         LOGGER.info("sum(\"{}\", \"{}\")", stn1, stn2);
 
